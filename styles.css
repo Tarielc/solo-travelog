@@ -10,6 +10,7 @@
         url('/media/images/unsplash_NDebrH0ZN5c.png');
     background-size: cover;
 }
+/* --- NAVBAR --- */
 
 /* Logo of Navbar */
 .navbar-logo{
@@ -51,6 +52,9 @@
     font-size: 1.5rem;
     color: #ffffff;
     text-decoration: none;
+}
+.navbar-menu ul a:hover{
+    text-decoration: underline;
 }
 
 /* Actions for Navbar */
