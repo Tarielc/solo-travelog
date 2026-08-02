@@ -2,3 +2,13 @@
     margin: 0;
     padding: 0;
 }
+
+.hero{
+    min-height: 100vh;
+    background-image:
+        linear-gradient(#00000099, #00000000),
+        url('/media/images/unsplash_NDebrH0ZN5c.png');
+    background-size: cover;
+
+    color: #ffffff;
+}
