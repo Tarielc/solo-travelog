@@ -4,21 +4,27 @@
 }
 
 .hero{
-    color: #ffffff;
-    font-family: "Sulphur Point", sans-serif;
-
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     min-height: 100vh;
+    padding: 0px 140px;
+
     background-image:
         linear-gradient(#00000099, #00000000),
         url('/media/images/unsplash_NDebrH0ZN5c.png');
     background-size: cover;
+
+    color: #ffffff;
+    font-family: "Nunito", sans-serif;
+
 
 }
 /* --- NAVBAR --- */
 .navbar{
     padding-top: 20px;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
 }
 /* Logo of Navbar */
@@ -44,6 +50,7 @@
     width: 26px;
 }
 .navbar-logo-text{
+    font-family: "Sulphur Point", sans-serif;
     color: #ffffff;
     font-weight: 700;
     font-size: 3.75rem;
@@ -100,7 +107,7 @@
 
 /* --- Main Content --- */
 .hero-main{
-    margin: 100px auto 0 140px;
+    margin-top: 100px;
 }
 .hero-main-title{
     max-width: 725px;
@@ -124,4 +131,37 @@
     
     border: 2px solid #D3D3D3;
     background: linear-gradient(#D3D3D3, #ffffff);
+}
+
+/* --- Features Container --- */
+.hero-features{
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+}
+.hero-features-box{
+    width: 380px;
+    height: 250px;
+    background: #BBDFF92a;
+    border: 1px solid #d6d5d5;
+    border-bottom: none;
+    border-radius: 25px;
+}
+.active-feature-box{
+    background: #5ebcff6c;
+}
+.hero-features-box-content{
+    margin: 45px 45px 0 45px;
+}
+.hero-features-box-content h2{
+    font-size: 2.25rem;
+    margin-bottom: 10px;
+}
+.hero-features-box-content div{
+    border: 2px solid #E3E3E3;
+    border-radius: 1px;
+}
+.hero-features-box-content p{
+    margin-top: 5px;
+    font-size: 1.25rem;
 }
