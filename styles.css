@@ -38,3 +38,15 @@
     font-weight: 700;
     font-size: 3.75rem;
 }
+
+.navbar-menu ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+.navbar-menu ul a{
+    font-family: "Nunito", sans-serif;
+    font-size: 1.5rem;
+    color: #ffffff;
+    text-decoration: none;
+}
