@@ -4,11 +4,15 @@
 }
 
 .hero{
+    color: #ffffff;
+    font-family: "Sulphur Point", sans-serif;
+
     min-height: 100vh;
     background-image:
         linear-gradient(#00000099, #00000000),
         url('/media/images/unsplash_NDebrH0ZN5c.png');
     background-size: cover;
+
 }
 /* --- NAVBAR --- */
 .navbar{
@@ -41,7 +45,6 @@
 }
 .navbar-logo-text{
     color: #ffffff;
-    font-family: "Sulphur Point", sans-serif;
     font-weight: 700;
     font-size: 3.75rem;
 }
