@@ -11,7 +11,12 @@
     background-size: cover;
 }
 /* --- NAVBAR --- */
-
+.navbar{
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
 /* Logo of Navbar */
 .navbar-logo{
     display: block;
