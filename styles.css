@@ -16,7 +16,7 @@
 }
 /* --- NAVBAR --- */
 .navbar{
-    padding: 20px 0;
+    padding-top: 20px;
     display: flex;
     justify-content: space-around;
     align-items: center;
@@ -96,4 +96,32 @@
 .navbar-actions-search:focus {
     outline: none;
     box-shadow: 0px 0px 5px #ffffff;
+}
+
+/* --- Main Content --- */
+.hero-main{
+    margin: 100px auto 0 140px;
+}
+.hero-main-title{
+    max-width: 725px;
+    font-size: 5rem;
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    text-transform: capitalize; 
+}
+.hero-main-paragraph {
+    max-width: 525px;
+    font-size: 1.25rem;
+}
+.hero-main-btn{
+    margin-top: 10px;
+
+    font-family: "Nunito", sans-serif;
+    font-weight: bolder;
+    font-size: 1.6rem;
+    padding: 4px 36px;
+    border-radius: 50px;
+    
+    border: 2px solid #D3D3D3;
+    background: linear-gradient(#D3D3D3, #ffffff);
 }
